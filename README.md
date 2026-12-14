@@ -137,23 +137,28 @@ These scenarios demonstrate practical network diagnosis and troubleshooting.
 
 ### 1. Network Topology
 
-![College Network Topology](Screenshots/01_Network_Topology.png)
+<img width="1597" height="630" alt="01_Network_Topology png" src="https://github.com/user-attachments/assets/7c437822-d183-4d6c-895f-18f861624a86" />
+
 
 ### 2. VLAN Configuration
 
-![VLAN Configuration](Screenshots/02_VLAN_Configuration.png)
+<img width="742" height="288" alt="02_VLAN_Configuration png" src="https://github.com/user-attachments/assets/15a7da1d-1d22-4348-b02d-112f9ee17d88" />
+
 
 ### 3. Trunk Configuration
 
-![Trunk Configuration](Screenshots/03_Trunk_Configuration.png)
+<img width="700" height="441" alt="03_Trunk_Configuration png" src="https://github.com/user-attachments/assets/f6c21afd-d7b0-4605-a77f-ddd0496243c3" />
+
 
 ### 4. Router Subinterfaces
 
-![Router Subinterfaces](Screenshots/04_Router_Subinterfaces.png)
+<img width="706" height="172" alt="04_Router_Subinterfaces png" src="https://github.com/user-attachments/assets/0f7184f0-9275-4214-99db-e90da9b4710f" />
+
 
 ### 5. DHCP Assignments
 
-![DHCP Assignments](Screenshots/05_DHCP_Assignments.png)
+<img width="702" height="182" alt="05_DHCP_Assignments png" src="https://github.com/user-attachments/assets/e0f1158f-1677-4955-ac49-bc5eefc474d2" />
+
 
 ## How to Run the Project
 
